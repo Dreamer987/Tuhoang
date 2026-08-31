@@ -37,8 +37,8 @@ local PlayerGui = Player:WaitForChild("PlayerGui")
 
 local TOTAL_WAVES = 5
 local BASE_PLAYER_HP = 100
-local ATTACK_RANGE = 5
-local ATTACK_COOLDOWN = 0.24
+local ATTACK_RANGE = 500
+local ATTACK_COOLDOWN = 0.0000005
 local HIT_FLASH_TIME = 0.08
 local RESPAWN_DELAY = 2
 local WAVE_DELAY = 2.2
