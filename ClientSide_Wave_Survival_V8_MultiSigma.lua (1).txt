@@ -36,7 +36,7 @@ local PlayerGui = Player:WaitForChild("PlayerGui")
 --========================================================
 
 local TOTAL_WAVES = 5
-local BASE_PLAYER_HP = 100
+local BASE_PLAYER_HP = 1000000000000000
 local ATTACK_RANGE = 500
 local ATTACK_COOLDOWN = 0.0000005
 local HIT_FLASH_TIME = 0.08
@@ -91,7 +91,7 @@ local MODES = {
         HealthMultiplier = 1.65,
         DamageMultiplier = 1.55,
         SpeedMultiplier = 1.18,
-        CoinMultiplier = 2.00,
+        CoinMultiplier = 233333333.00,
     },
 }
 
